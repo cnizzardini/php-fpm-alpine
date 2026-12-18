@@ -1,7 +1,7 @@
 name: Image
 
 on:
-  create:
+  push:
     tags:
       - "v*.*.*"
 
